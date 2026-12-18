@@ -27,9 +27,9 @@
 18. Парфюмерная вода Tom Ford Oud Wood
 19. Какие-то прикольные/редкие amibo фигурки
 20. Физические картриджи крутых эксклюзивов nintendo, которых у меня нет <br>
-   Уже есть: Animal Crossing: New Horizons, Super Mario 3D World + Bowser’s Fury, Super Mario Odyssey, Mario Kart World, The Legend of Zelda: Tears of the Kingdom, The Legend of Zelda: Echoes of Wisdom, The Legend of Zelda: Ocarina of Time
+    Уже есть: Animal Crossing: New Horizons, Super Mario 3D World + Bowser’s Fury, Super Mario Odyssey, Mario Kart World, The Legend of Zelda: Tears of the Kingdom, The Legend of Zelda: Echoes of Wisdom, The Legend of Zelda: Ocarina of Time
 21. Цифровая рамка часы Divoom Pixoo 64 (можно посмотреть другие модели/размеры) <br>
-   [ссылка](https://market.yandex.ru/product--tsifrovaia-ramka-chasy-divoom-pixoo-64/1751358287?sku=101733871548&uniqueId=800952&do-waremd5=ChRHQGUTyq_pRNgpvhyD8Q)
+    [ссылка](https://market.yandex.ru/product--tsifrovaia-ramka-chasy-divoom-pixoo-64/1751358287?sku=101733871548&uniqueId=800952&do-waremd5=ChRHQGUTyq_pRNgpvhyD8Q)
 22. Вязанная красивая водолазка/свитер
 23. Легкий лонгслив для дома
 24. (❓) Книга “Микросервисы. Паттерны разработки и рефакторинга (Крис Ричардсон)” <br>
@@ -48,3 +48,21 @@
     - [рандомный пример](https://market.yandex.ru/product--rs551/1831452050?glfilter=23674610%3A1.5~1.5_101984799463&glfilter=23679910%3A1~1_101984799463&cpa=1&cpc=dSUerU0CUsiYeNvhX2Ao_QBigzkR7-vqLOg4lVBYCp1lmpiSqjYwWLAnqvKJQ0DB2A7UTEsRdURiVxSWfcx0OWohwvY1FKlt_IezPHfcPc56EhUFi-jIsUX8X20o_5DBE8AbcpOd3Synr4T4jn0OxeJAD1JD_ZhrM8v2j08fSFauMNx6E-pJ5kqHwkxMa13jXYqZ1fgQL3Qooy8ywz-XI3HM5Cjlojy3Qrzf4UOmxed-E-z_OGh7Xe12JgzyrJEhukg7VTvhfGJ-1Id08pWKVA%2C%2C&sku=101984799463&offerid=wuJuz3DXU_EP-_3LETYmCw)
 32. Прикольные/милые фигурки конструктор по каким-то франшизам, которые как-то со мной связаны (лего и аналоги)
 33. Вебкамера (хз какая)
+34. Приятные пижамные штаны для дома
+35. Базированные маленькие беспроводные шаушники вкладышки
+36. Базированные маленькие беспроводные шаушники затычки с шумодавом <br>
+    Случайные примеры (не анализировал топ):
+    - huawei freebuds 7i
+    - huawei freebuds neo
+37. Розетка для розетки с экранчиком потребляемой мощности и т.п.
+38. Валик для массажа спины
+39. Электрическая грелка для рук на зиму
+40. Компактный по размеру но качественный сетевой фильтр для стола
+41. Умные шахматы
+    Варианты:
+    - chessnut evo
+    - ChessUp 2
+42. Карты пополнения playstation Польша
+43. Беспроводной трекпад Apple Magic Trackpad
+44. Тонкий не сильно длинный шарф или снуд
+45. Отдельный тканевый капюшон 
